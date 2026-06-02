@@ -1,0 +1,52 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+.map-line {
+  position: absolute;
+  border: 2px dashed rgba(139, 94, 52, 0.22);
+  border-color: rgba(139, 94, 52, 0.22) transparent transparent transparent;
+  border-radius: 50%;
+}
+
+.stamp-icon,
+.contact-mark {
+  display: inline-grid;
+  flex-shrink: 0;
+  place-items: center;
+  border-radius: 999px;
+  background: rgba(180, 109, 66, 0.14);
+  color: #b46d42;
+  font-weight: 900;
+}
+
+.stamp-icon {
+  height: 1.75rem;
+  width: 1.75rem;
+}
+
+.contact-mark {
+  margin-top: 0.2rem;
+  height: 1.4rem;
+  width: 1.4rem;
+  font-size: 0.75rem;
+}
+
+::selection {
+  background: rgba(180, 109, 66, 0.24);
+}
