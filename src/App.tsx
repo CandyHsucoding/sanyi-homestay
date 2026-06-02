@@ -444,6 +444,20 @@ export default function App() {
                   <p className="text-bark/70">Villa／包棟型民宿，4 間臥室、起居室、4 間衛浴</p>
                 </div>
               </div>
+              <div className="flex gap-3">
+                <span className="contact-mark">訂</span>
+                <div>
+                  <p className="font-black">訂房連結</p>
+                  <a
+                    href={bookingUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="break-all text-forest-700 underline decoration-forest-300 underline-offset-4 hover:text-forest-900"
+                  >
+                    Booking.com｜纖宴山莊民宿
+                  </a>
+                </div>
+              </div>
             </div>
           </div>
           <div className="min-h-[24rem] overflow-hidden rounded-[1.8rem] border border-dashed border-wood/35 bg-cream/70 p-4 shadow-card">
