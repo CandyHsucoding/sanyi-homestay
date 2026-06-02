@@ -10,15 +10,68 @@ type TimelineItem = {
   detail: string;
 };
 
+type Highlight = {
+  icon: string;
+  title: string;
+  text: string;
+};
+
+const bookingUrl =
+  "https://www.booking.com/hotel/tw/xian-yan-shan-zhuang.zh-tw.html";
+const lineUrl = "https://line.me/R/ti/p/@your-line-id";
+
+const highlights: Highlight[] = [
+  {
+    icon: "棟",
+    title: "包棟 Villa",
+    text: "適合家庭、好友與小團體入住，保留同行者專屬的山居時光。",
+  },
+  {
+    icon: "房",
+    title: "4 間臥室",
+    text: "多人旅行也能保有舒適休息空間，適合兩天一夜慢旅行。",
+  },
+  {
+    icon: "浴",
+    title: "4 間衛浴",
+    text: "包棟住宿更從容，早晚盥洗不必互相等待。",
+  },
+  {
+    icon: "廚",
+    title: "設備齊全廚房",
+    text: "可準備早餐、宵夜或簡單料理，讓旅行多一點家的溫度。",
+  },
+  {
+    icon: "停",
+    title: "免費私人停車",
+    text: "自駕抵達三義更方便，適合安排周邊景點串遊。",
+  },
+  {
+    icon: "園",
+    title: "花園露台",
+    text: "在山林綠意間聊天、看景、放空，感受苗栗山城慢節奏。",
+  },
+  {
+    icon: "唱",
+    title: "卡拉 OK",
+    text: "夜晚回到山莊後，讓家人朋友的聚會更有記憶點。",
+  },
+  {
+    icon: "遊",
+    title: "桌遊娛樂",
+    text: "雨天、夜晚或親子時光，都能在室內自在同樂。",
+  },
+];
+
 const chapters: Chapter[] = [
   {
     title: "第一章｜落腳山林，初見五月雪",
-    description: "從雙湖村大坑緩緩進山，讓桐花白與林間微風成為旅行的第一個註腳。",
+    description: "抵達雙湖村大坑，先在山林 Villa 放下行李，讓桐花白與午後山風成為旅程開場。",
     imageTone: "from-tung via-cream to-forest-100",
   },
   {
     title: "第二章｜時光長廊，走過挑炭古道",
-    description: "沿著昔日挑炭足跡前行，在石階、林蔭與山徑之間聽見三義山城的故事。",
+    description: "沿著昔日挑炭足跡前行，在石階、林蔭與古道故事之間，讀懂三義的山城時間。",
     imageTone: "from-forest-100 via-cream to-[#d4b389]",
   },
   {
@@ -37,22 +90,22 @@ const dayOne: TimelineItem[] = [
   {
     time: "13:30",
     title: "抵達三義",
-    detail: "沿山線進入雙湖村，先把步調放慢。",
+    detail: "沿山線進入苗栗三義，先把步調從城市切換成山城慢速。",
   },
   {
     time: "14:30",
     title: "漫步挑炭古道",
-    detail: "選一段親子友善路線，感受林蔭與古道故事。",
+    detail: "選一段親子友善路線，感受林蔭、石階與古道故事。",
   },
   {
-    time: "16:30",
+    time: "15:30",
     title: "入住纖宴山莊",
-    detail: "回到大坑山林民宿，整理行李、泡茶、看山。",
+    detail: "15:00 後可入住，回到包棟 Villa 整理行李、泡茶、看山。",
   },
   {
     time: "18:30",
-    title: "享用民宿設施",
-    detail: "共享廚房、觀景陽台與放鬆空間，適合好友或小團體慢慢聚。",
+    title: "享用山莊設施",
+    detail: "使用廚房、露台、卡拉 OK 與桌遊，讓家庭好友自在相聚。",
   },
 ];
 
@@ -60,7 +113,7 @@ const dayTwo: TimelineItem[] = [
   {
     time: "08:30",
     title: "火炎山健行",
-    detail: "走訪三義代表性自然地景，依體力選擇合適路段。",
+    detail: "走訪三義代表性自然地景，依同行者體力安排合適路段。",
   },
   {
     time: "12:30",
@@ -70,44 +123,16 @@ const dayTwo: TimelineItem[] = [
   {
     time: "14:00",
     title: "鐵道咖啡",
-    detail: "在舊山線周邊停留，享受咖啡與午後慢行。",
+    detail: "在舊山線周邊停留，享受咖啡、鐵道與午後慢行。",
   },
   {
     time: "16:00",
     title: "回程",
-    detail: "帶著桐花、古道、山稜與老橋的記憶下山。",
+    detail: "11:00 前完成退房後，可依路線彈性安排景點與返程。",
   },
 ];
 
-const facilities = [
-  {
-    icon: "宿",
-    title: "舒適住宿",
-    text: "清爽房型、柔和光線與山居氛圍，適合親子、好友與小團體入住。",
-  },
-  {
-    icon: "憩",
-    title: "放鬆設施",
-    text: "旅行後能自在停留的休憩角落，讓山林夜晚回到舒服的節奏。",
-  },
-  {
-    icon: "炊",
-    title: "共享廚房",
-    text: "可安排簡單料理、熱茶與同行者的晚間小聚。",
-  },
-  {
-    icon: "景",
-    title: "觀景陽台",
-    text: "眺望三義山色，晨間看霧、午後聽風、夜裡看星。",
-  },
-];
-
-const attractions = [
-  "挑炭古道",
-  "火炎山",
-  "龍騰斷橋",
-  "桐花步道",
-];
+const attractions = ["挑炭古道", "火炎山", "龍騰斷橋", "桐花步道"];
 
 function MapPattern() {
   return (
@@ -141,7 +166,7 @@ function ImagePlaceholder({
       <div className="absolute right-7 top-7 rounded-full bg-tung/70 px-3 py-1 text-xs font-semibold tracking-[0.2em] text-bark">
         PHOTO
       </div>
-      <div className="absolute left-7 top-7 max-w-[12rem] text-lg font-bold leading-snug text-bark">
+      <div className="absolute left-7 top-7 max-w-[13rem] text-lg font-bold leading-snug text-bark">
         {label}
       </div>
     </div>
@@ -208,15 +233,15 @@ export default function App() {
               <span className="text-sm font-black">山</span>
             </div>
             <div>
-              <p className="font-serif text-lg font-black">纖宴山莊民宿</p>
-              <p className="text-xs font-semibold tracking-[0.18em] text-forest-700">SANYI SLOW TRIP</p>
+              <p className="font-serif text-lg font-black">三義時空微旅行</p>
+              <p className="text-xs font-semibold tracking-[0.18em] text-forest-700">纖宴山莊民宿</p>
             </div>
           </div>
           <a
-            href="#contact"
+            href="#booking"
             className="hidden rounded-full bg-forest-700 px-5 py-3 text-sm font-bold text-tung shadow-soft transition hover:bg-forest-900 sm:inline-flex"
           >
-            LINE 預約
+            查看訂房
           </a>
         </nav>
 
@@ -224,29 +249,27 @@ export default function App() {
           <div>
             <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-clay/25 bg-tung/75 px-4 py-2 text-sm font-bold text-clay shadow-card">
               <span className="h-2 w-2 rounded-full bg-clay" />
-              三義時空微旅行｜纖宴山莊民宿
+              Villa／包棟型民宿｜苗栗三義雙湖村
             </div>
             <h1 className="font-serif text-5xl font-black leading-tight text-forest-900 md:text-7xl">
               三義時空
               <span className="block text-clay">微旅行</span>
             </h1>
             <p className="mt-6 max-w-2xl text-xl font-medium leading-9 text-bark/76 md:text-2xl">
-              尋山、聽風，住進桐花與古道之間
+              住進山林 Villa，展開一場桐花、古道與鐵道的慢旅行
             </p>
             <div className="mt-8 flex flex-col gap-4 sm:flex-row">
               <a
-                href="#contact"
+                href="#booking"
                 className="inline-flex items-center justify-center gap-2 rounded-full bg-forest-700 px-7 py-4 text-base font-black text-tung shadow-soft transition hover:-translate-y-0.5 hover:bg-forest-900"
               >
-                <span aria-hidden="true">LINE</span>
-                立即預約住宿
+                查看房型與訂房
               </a>
               <a
                 href="#itinerary"
                 className="inline-flex items-center justify-center gap-2 rounded-full border border-wood/25 bg-tung/80 px-7 py-4 text-base font-black text-bark shadow-card transition hover:-translate-y-0.5 hover:bg-white"
               >
-                <span aria-hidden="true">↓</span>
-                查看兩日行程
+                規劃兩日微旅行
               </a>
             </div>
           </div>
@@ -254,9 +277,9 @@ export default function App() {
           <div className="relative">
             <div className="absolute -left-7 -top-7 h-24 w-24 rounded-full border-[14px] border-tung/80" />
             <div className="rounded-[2rem] border border-wood/15 bg-tung/75 p-4 shadow-soft backdrop-blur">
-              <ImagePlaceholder label="桐花、古道、山城與夜宿大坑" tone="from-tung via-cream to-forest-100" />
+              <ImagePlaceholder label="包棟 Villa、花園露台與山林慢旅照片預留" tone="from-tung via-cream to-forest-100" />
               <div className="grid gap-3 pt-4 sm:grid-cols-3">
-                {["雙湖村大坑", "親子友善", "山林慢旅"].map((tag) => (
+                {["4 房 4 衛", "免費 Wi-Fi", "私人停車"].map((tag) => (
                   <div key={tag} className="rounded-2xl bg-forest-50 px-4 py-3 text-center text-sm font-black text-forest-700">
                     {tag}
                   </div>
@@ -269,17 +292,17 @@ export default function App() {
 
       <section className="px-5 py-16 md:px-8" id="about">
         <div className="mx-auto grid max-w-7xl gap-8 lg:grid-cols-[.88fr_1.12fr]">
-          <ImagePlaceholder label="纖宴山莊民宿｜山林住宿照片預留" tone="from-forest-100 via-tung to-[#d7c0a2]" />
+          <ImagePlaceholder label="纖宴山莊民宿｜山林 Villa 照片預留" tone="from-forest-100 via-tung to-[#d7c0a2]" />
           <div className="rounded-[1.8rem] border border-wood/15 bg-tung/75 p-8 shadow-card backdrop-blur md:p-10">
-            <p className="mb-3 text-sm font-black tracking-[0.3em] text-clay">ABOUT STAY</p>
+            <p className="mb-3 text-sm font-black tracking-[0.3em] text-clay">ABOUT VILLA</p>
             <h2 className="font-serif text-3xl font-black text-forest-900 md:text-4xl">
-              纖宴山莊民宿｜雙湖村大坑
+              纖宴山莊民宿
             </h2>
             <p className="mt-6 text-lg leading-9 text-bark/78">
-              位於三義雙湖村大坑的山林民宿，鄰近挑炭古道、五月雪桐花步道、火炎山與龍騰斷橋，適合親子、好友、慢旅行與小團體住宿。
+              纖宴山莊民宿位於苗栗縣三義鄉双湖村 22 鄰大坑 55 之 3 號，是適合家庭、好友與小團體入住的 Villa／包棟型民宿。旅人可以在山林之間共享起居室、設備齊全廚房、花園、共用休息室與露台，把三義旅行安排成更自在的慢生活停留。
             </p>
             <div className="mt-8 grid gap-3 sm:grid-cols-3">
-              {["古道散步", "桐花山景", "小團體住宿"].map((item) => (
+              {["家庭包棟", "好友小旅行", "山城慢活"].map((item) => (
                 <div key={item} className="rounded-2xl border border-wood/10 bg-cream/65 px-4 py-4 text-center font-bold text-bark">
                   {item}
                 </div>
@@ -291,9 +314,28 @@ export default function App() {
 
       <section className="px-5 py-16 md:px-8">
         <SectionIntro
+          eyebrow="Villa Highlights"
+          title="民宿亮點卡片"
+          text="包棟住宿需要的不只是床位，而是能一起煮飯、聊天、唱歌、玩桌遊與好好休息的完整空間。"
+        />
+        <div className="mx-auto grid max-w-7xl gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          {highlights.map((item) => (
+            <article key={item.title} className="rounded-[1.4rem] border border-wood/15 bg-tung/78 p-6 shadow-card transition hover:-translate-y-1 hover:shadow-soft">
+              <div className="mb-5 grid h-14 w-14 place-items-center rounded-2xl bg-forest-100 text-forest-700">
+                <span className="font-serif text-2xl font-black">{item.icon}</span>
+              </div>
+              <h3 className="font-serif text-xl font-black text-forest-900">{item.title}</h3>
+              <p className="mt-3 text-sm leading-7 text-bark/70">{item.text}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="px-5 py-16 md:px-8">
+        <SectionIntro
           eyebrow="Four Chapters"
           title="四大微旅行章節"
-          text="把三義的自然地景、老山線記憶與山林住宿串成一段可慢慢收藏的兩日旅行。"
+          text="把三義的自然地景、老山線記憶與山林 Villa 串成一段可慢慢收藏的兩日旅行。"
         />
         <div className="mx-auto grid max-w-7xl gap-6 md:grid-cols-2">
           {chapters.map((chapter) => (
@@ -312,32 +354,11 @@ export default function App() {
         <SectionIntro
           eyebrow="Two-Day Route"
           title="Day 1 / Day 2 兩日行程"
-          text="用不趕路的節奏，把古道、住宿、健行、老橋與咖啡安排在剛好的距離裡。"
+          text="用不趕路的節奏，把古道、包棟住宿、健行、老橋與咖啡安排在剛好的距離裡。"
         />
         <div className="mx-auto grid max-w-7xl gap-6 lg:grid-cols-2">
-          <Timeline title="Day 1｜住進山林" items={dayOne} />
-          <Timeline title="Day 2｜走向地景" items={dayTwo} />
-        </div>
-      </section>
-
-      <section className="px-5 py-16 md:px-8">
-        <SectionIntro
-          eyebrow="Facilities"
-          title="設施介紹"
-          text="保留民宿該有的自在與實用，讓親子、好友與小團體都有能停留的角落。"
-        />
-        <div className="mx-auto grid max-w-7xl gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          {facilities.map((facility) => {
-            return (
-              <article key={facility.title} className="rounded-[1.4rem] border border-wood/15 bg-tung/78 p-6 shadow-card">
-                <div className="mb-5 grid h-14 w-14 place-items-center rounded-2xl bg-forest-100 text-forest-700">
-                  <span className="font-serif text-2xl font-black">{facility.icon}</span>
-                </div>
-                <h3 className="font-serif text-xl font-black text-forest-900">{facility.title}</h3>
-                <p className="mt-3 text-sm leading-7 text-bark/70">{facility.text}</p>
-              </article>
-            );
-          })}
+          <Timeline title="Day 1｜入住山林 Villa" items={dayOne} />
+          <Timeline title="Day 2｜走向山城地景" items={dayTwo} />
         </div>
       </section>
 
@@ -348,7 +369,7 @@ export default function App() {
               <p className="mb-3 text-sm font-black uppercase tracking-[0.32em] text-cream">Nearby</p>
               <h2 className="font-serif text-3xl font-black md:text-4xl">周邊景點</h2>
               <p className="mt-5 leading-8 text-tung/78">
-                從民宿出發，把三義最有代表性的山徑、地景、鐵道與桐花步道串成一張復古旅行地圖。
+                從山莊出發，把三義最有代表性的山徑、地景、鐵道與桐花步道串成一張復古旅行地圖。
               </p>
             </div>
             <div className="grid gap-4 sm:grid-cols-2">
@@ -368,54 +389,70 @@ export default function App() {
         </div>
       </section>
 
-      <section className="px-5 py-16 md:px-8" id="contact">
+      <section className="px-5 py-16 md:px-8" id="booking">
         <SectionIntro
           eyebrow="Booking"
-          title="聯絡預約"
-          text="想安排親子旅行、好友小聚或兩日山城慢旅，可以先用 LINE 詢問日期與房型。"
+          title="訂房資訊"
+          text="想安排家庭包棟、好友旅行或三義兩日微旅行，可以先查看 Booking 房況，再用 LINE 詢問細節。"
         />
         <div className="mx-auto grid max-w-7xl gap-6 lg:grid-cols-[.9fr_1.1fr]">
           <div className="rounded-[1.8rem] border border-wood/15 bg-tung/80 p-8 shadow-card">
-            <a
-              href="https://line.me/R/ti/p/@your-line-id"
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex w-full items-center justify-center gap-3 rounded-full bg-forest-700 px-6 py-4 text-lg font-black text-tung shadow-soft transition hover:bg-forest-900"
-            >
-              <span aria-hidden="true">LINE</span>
-              LINE 預約住宿
-            </a>
+            <div className="grid gap-4 sm:grid-cols-2">
+              <a
+                href={bookingUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center justify-center rounded-full bg-forest-700 px-6 py-4 text-base font-black text-tung shadow-soft transition hover:bg-forest-900"
+              >
+                Booking.com 訂房
+              </a>
+              <a
+                href={lineUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center justify-center rounded-full border border-wood/25 bg-cream px-6 py-4 text-base font-black text-bark shadow-card transition hover:bg-tung"
+              >
+                LINE 詢問
+              </a>
+            </div>
             <div className="mt-7 space-y-4 text-base leading-7">
-              <div className="flex gap-3">
-                <span className="contact-mark">電</span>
-                <div>
-                  <p className="font-black">電話</p>
-                  <p className="text-bark/70">請替換為民宿電話</p>
-                </div>
-              </div>
               <div className="flex gap-3">
                 <span className="contact-mark">址</span>
                 <div>
                   <p className="font-black">地址</p>
-                  <p className="text-bark/70">苗栗縣三義鄉雙湖村大坑｜請替換完整地址</p>
+                  <p className="text-bark/70">苗栗縣三義鄉双湖村 22 鄰大坑 55 之 3 號</p>
                 </div>
               </div>
               <div className="flex gap-3">
-                <span className="contact-mark">旅</span>
+                <span className="contact-mark">入</span>
                 <div>
-                  <p className="font-black">適合旅型</p>
-                  <p className="text-bark/70">親子、好友、慢旅行、小團體住宿</p>
+                  <p className="font-black">入住時間</p>
+                  <p className="text-bark/70">15:00 後</p>
+                </div>
+              </div>
+              <div className="flex gap-3">
+                <span className="contact-mark">退</span>
+                <div>
+                  <p className="font-black">退房時間</p>
+                  <p className="text-bark/70">11:00 前</p>
+                </div>
+              </div>
+              <div className="flex gap-3">
+                <span className="contact-mark">型</span>
+                <div>
+                  <p className="font-black">住宿型態</p>
+                  <p className="text-bark/70">Villa／包棟型民宿，4 間臥室、起居室、4 間衛浴</p>
                 </div>
               </div>
             </div>
           </div>
-          <div className="min-h-[22rem] overflow-hidden rounded-[1.8rem] border border-dashed border-wood/35 bg-cream/70 p-4 shadow-card">
-            <div className="grid h-full min-h-[20rem] place-items-center rounded-[1.25rem] bg-tung/65 text-center">
+          <div className="min-h-[24rem] overflow-hidden rounded-[1.8rem] border border-dashed border-wood/35 bg-cream/70 p-4 shadow-card">
+            <div className="grid h-full min-h-[22rem] place-items-center rounded-[1.25rem] bg-tung/65 text-center">
               <div className="max-w-sm px-5">
                 <div className="stamp-icon mx-auto mb-4 h-12 w-12 text-lg">圖</div>
                 <p className="font-serif text-2xl font-black text-forest-900">Google Map iframe 預留區</p>
                 <p className="mt-3 text-sm leading-7 text-bark/65">
-                  之後可將 Google Maps 分享嵌入碼貼到這個區塊，替換成真實位置地圖。
+                  之後可將 Google Maps 分享嵌入碼貼到這個區塊，替換成「纖宴山莊民宿」真實位置地圖。
                 </p>
               </div>
             </div>
