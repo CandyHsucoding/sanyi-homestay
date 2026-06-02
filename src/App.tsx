@@ -17,7 +17,7 @@ type Highlight = {
 };
 
 const bookingUrl =
-  "https://www.booking.com/hotel/tw/xian-yan-shan-zhuang.zh-tw.html";
+  "https://www.booking.com/hotel/tw/xian-yan-shan-zhuang.zh-tw.html?aid=367380&label=xian-yan-shan-zhuang-X2LsUwhYXbpQNH1clX2%2AOwS714148440938%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atikwd-2408439419214%3Alp9217672%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YfOICo1LOVmedCheM5IsVuI&sid=f7067d3727c59386cc5f041e356c62fe&dest_id=-2636137&dest_type=city&dist=0&group_adults=2&hapos=1&hpos=1&no_rooms=1&req_adults=2&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1780364066&srpvid=35a10a43810b0561&type=total&ucfs=1";
 const lineUrl = "https://line.me/R/ti/p/@your-line-id";
 
 const highlights: Highlight[] = [
